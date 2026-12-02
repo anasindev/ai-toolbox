@@ -18,6 +18,7 @@ A repo can override the global config with its own `.ai-toolbox.yaml` at its roo
 - **writing-for-humans.** Rules for any document a human reads: conclusion first, length per document type, no AI writing tics.
 - **capture-learnings.** Writes reusable knowledge from a piece of work into an Obsidian vault (`vault.path`).
 - **clean-commit.** `/clean-commit`: removes debug leftovers, documents a surprising solution if needed, commits.
+- **jira-create-story.** `/jira-create-story SUBJECT`: reads prior tickets, maps every consumer, agrees the design, creates the Story and its blocking links.
 - **jira-plan-story.** `/jira-plan-story KEY`: splits a Story into ordered subtasks with an implementation brief each.
 - **jira-dev-story.** `/jira-dev-story KEY`: implements those subtasks, TDD, one commit each.
 - **jira-dev-bug.** `/jira-dev-bug KEY`: root cause, argued fix, regression test, one commit.
